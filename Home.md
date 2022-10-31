@@ -1,7 +1,7 @@
 ```
 Author: RamCharanThota
-Branch: example-task
-Commit: 407eb976af020b5b53f40ef39206ed8682173dcb
+Branch: exampletask
+Commit: 2acfc109ff8bdb1bca156492876b1a23827496c7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
